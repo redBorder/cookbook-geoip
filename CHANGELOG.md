@@ -1,6 +1,13 @@
 cookbook-geoip CHANGELOG
 ===============
 
+## 1.0.5
+
+  - Miguel Negrón
+    - [4b8b681] Merge pull request #15 from redBorder/feature/sbom
+  - manegron
+    - [4b8b681] Generate the SBOM and the vulnerability report of each release
+
 ## 1.0.4
 
   - manegron
