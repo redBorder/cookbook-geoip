@@ -1,6 +1,13 @@
 cookbook-geoip CHANGELOG
 ===============
 
+## 1.0.8
+
+  - Miguel Negrón
+    - [52dc7fa] Merge pull request #21 from redBorder/improvement/#28026_cookbook_sbom_deps
+  - manegron
+    - [01b91fb] Add the cookbook dependencies and the installed packages to the SBOM
+
 ## 1.0.7
 
   - Miguel Negrón
