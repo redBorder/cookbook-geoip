@@ -1,6 +1,13 @@
 cookbook-geoip CHANGELOG
 ===============
 
+## 1.0.7
+
+  - Miguel Negrón
+    - [50bedc5] Merge pull request #20 from redBorder/improvement/#28023_actions_node24
+  - manegron
+    - [111423f] Update the pinned actions to their Node 24 versions
+
 ## 1.0.6
 
   - Miguel Negrón
