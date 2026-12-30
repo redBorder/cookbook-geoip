@@ -1,6 +1,13 @@
 cookbook-geoip CHANGELOG
 ===============
 
+## 1.0.6
+
+  - Miguel Negrón
+    - [f8b21b1] Merge pull request #16 from redBorder/improvement/#27985_pin_ci_tools
+  - manegron
+    - [09a773c] Pin the CI tools and restrict the workflow token
+
 ## 1.0.5
 
   - Miguel Negrón
